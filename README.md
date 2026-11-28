@@ -39,8 +39,8 @@
 
 --- 
 #  My Stats 📊
-![elon-fask's Stats](https://github-readme-stats.vercel.app/api?username=elon-fask&theme=tokyonight&show_icons=true&hide_border=false&count_private=true) 
-![elon-fask's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=elon-fask&theme=tokyonight&show_icons=true&hide_border=false&layout=compact)
+![elon-fask's Stats](https://github-stats-extended.vercel.app/api?username=elon-fask&theme=tokyonight&show_icons=true&hide_border=false&count_private=true) 
+![elon-fask's Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=elon-fask&theme=tokyonight&show_icons=true&hide_border=false&layout=compact)
 <!-- ![elon-fask's Streak](https://github-readme-streak-stats.herokuapp.com/?user=elon-fask&theme=tokyonight&hide_border=false) -->
 [![elon-fask's Streak](https://streak-stats.demolab.com/?user=elon-fask&theme=tokyonight)](https://streak-stats.demolab.com/?user=elon-fask&theme=tokyonight)
 <div>
@@ -57,7 +57,7 @@
 ---
 
 <!-- [![wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=Elon_Fask&theme=dark)](https://github.com/Elon-Fask/Elon-Fask) -->
-[![elon's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=elonfask&theme=tokyonight)](https://github.com/elon-fask/Elon-Fask)
+[![elon's WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=elonfask&theme=tokyonight)](https://github.com/elon-fask/Elon-Fask)
 
 
 <!-- ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Elon-Fask&theme=dark&show_icons=true&count_private=true " GutHub Stats") -->
